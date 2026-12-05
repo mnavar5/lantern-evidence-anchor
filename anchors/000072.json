@@ -1,0 +1,11 @@
+{
+  "chain_head": "3fd448321dec6f6171d4f1188b4fc1bed4280d43ef50da1b83445b7585249a11",
+  "checkpoint_hash": "59b847dfa8c7295c8144e8e40dbf4d097973af4c5234645255f1ae94ef86ace3",
+  "created": "2026-12-05T02:40:59.958108+00:00",
+  "first_capture": 23925,
+  "last_capture": 24161,
+  "leaves": 237,
+  "merkle_root": "9d8fd30a707f4adc4beb8d5f5a96b5880c055c8bb7df9d9016c640786ee97993",
+  "prev_checkpoint": "d8ecc41b07307995705186c177eaf0dfb3cf446b83254e019ca36e732162d5ae",
+  "seq": 72
+}
